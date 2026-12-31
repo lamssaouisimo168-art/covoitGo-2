@@ -2,7 +2,7 @@
 
 session_start();
 
-require_once __DIR__ . "/../config.php";
+require_once __DIR__ . "/../config/Database.php";
 
 $message = "";
 
@@ -152,7 +152,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
         <p class="text-center text-sm text-gray-500 mt-6">
             Vous n'avez pas de compte ?
-            <a href="register.php" class="text-brand font-bold">
+            <a href="inscription.php" class="text-brand font-bold">
                 Inscrivez-vous
             </a>
         </p>

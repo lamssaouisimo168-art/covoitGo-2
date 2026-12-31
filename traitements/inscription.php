@@ -1,6 +1,6 @@
 <?php
 
-require_once __DIR__ . "/../config.php";
+require_once __DIR__ . "/../config/Database.php";
 
 $message = "";
 
@@ -193,7 +193,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 
         <p class="text-center text-sm text-gray-500 mt-6">
             Déjà inscrit ?
-            <a href="login.php" class="text-brand font-bold">
+            <a href="../connexion.php" class="text-brand font-bold">
                 Connexion
             </a>
         </p>
